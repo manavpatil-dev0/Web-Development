@@ -1,1 +1,2 @@
-Strting my web dev journey!
+A structured repository documenting my daily MERN Stack learning journey, covering MongoDB, Express.js, React, Node.js, REST APIs, authentication, and full-stack project development.
+
